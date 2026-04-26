@@ -1,0 +1,12 @@
+names:
+- Apple
+- Banana
+- Grapes
+- Orange
+- Pineapple
+- Watermelon
+nc: 6
+path: dataset
+test: dataset/test/images
+train: dataset/train/images
+val: dataset/valid/images

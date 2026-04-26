@@ -1,0 +1,8 @@
+{
+  "Experiment": "From Scratch",
+  "Precision": 0.6365,
+  "Recall": 0.3777,
+  "F1": 0.474,
+  "mAP@0.5": 0.3249,
+  "mAP@0.5:0.95": 0.2277
+}

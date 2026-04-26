@@ -1,0 +1,8 @@
+{
+  "Experiment": "Fine-tuning (COCO pretrained \u2192 Fruit)",
+  "Precision": 0.6249,
+  "Recall": 0.4155,
+  "F1": 0.4991,
+  "mAP@0.5": 0.3485,
+  "mAP@0.5:0.95": 0.2318
+}

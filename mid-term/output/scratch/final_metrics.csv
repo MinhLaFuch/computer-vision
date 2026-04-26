@@ -1,0 +1,2 @@
+Experiment,Precision,Recall,F1,mAP@0.5,mAP@0.5:0.95
+From Scratch,0.6365,0.3777,0.474,0.3249,0.2277
